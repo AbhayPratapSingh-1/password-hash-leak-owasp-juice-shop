@@ -20,26 +20,25 @@ Watch here: https://youtu.be/oxz6hje9OdE?si=IbF2YWRxVbwvbDTX
 ## ⚙️ Steps Performed
 This walkthrough demonstrates how a Sensitive Data Exposure vulnerability can occur in a web application through insecure API design.
 
-1. The application is accessed and a valid user session is established by logging in.
+1. Begin by accessing the application and logging in with a valid user account to establish an authenticated session.
 
-2. The client-side behavior of the application is analyzed to understand how it communicates with the backend services.
+2. Explore the application interface to understand how different features interact with backend services.
 
-3. Network traffic is inspected using browser developer tools to observe API requests and responses exchanged with the server.
+3. Open the browser’s developer tools and navigate to the Network tab to monitor all API requests and responses.
 
-4. During this analysis, an API endpoint is identified that returns user-related data.
+4. While interacting with the application, observe the API calls being made, especially those related to user data.
 
-5. The endpoint is evaluated for proper access control and data handling practices.
+5. Identify any endpoints that return user-specific information and examine their responses carefully.
 
-6. It is observed that the response from the endpoint includes sensitive information that should not be exposed to the client.
+6. Evaluate whether the data returned by these endpoints is appropriate or if it includes unnecessary sensitive information.
 
-7. Among the exposed data, a password hash associated with the authenticated user is found.
+7. Look for indicators of exposed confidential data, such as hashed passwords or internal identifiers.
 
-8. This indicates a failure in protecting sensitive data at the API level.
+8. Analyze the implications of such exposure and determine whether proper data protection measures are in place.
 
-9. The issue is categorized under Sensitive Data Exposure, as confidential information is unnecessarily disclosed.
+9. Based on the findings, classify the issue under Sensitive Data Exposure if sensitive information is unnecessarily disclosed.
 
-10. The findings are documented and demonstrated within a controlled lab environment.
-
+10. Document the observations and summarize the security impact within a controlled and ethical testing environment.
 ## ⚠️ Disclaimer
 This project is for **educational purposes only**.  
 All testing was performed in a controlled lab environment.
