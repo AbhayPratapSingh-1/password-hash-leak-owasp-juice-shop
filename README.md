@@ -18,11 +18,27 @@ Obtain the password hash of the currently logged-in user through a vulnerable RE
 Watch here: https://youtu.be/oxz6hje9OdE?si=IbF2YWRxVbwvbDTX
 
 ## ⚙️ Steps Performed
-1. Logged into the application
-2. Intercepted/observed API requests
-3. Identified vulnerable endpoint
-4. Accessed endpoint directly
-5. Retrieved password hash from response
+This walkthrough demonstrates how a Sensitive Data Exposure vulnerability can occur in a web application through insecure API design.
+
+1. The application is accessed and a valid user session is established by logging in.
+
+2. The client-side behavior of the application is analyzed to understand how it communicates with the backend services.
+
+3. Network traffic is inspected using browser developer tools to observe API requests and responses exchanged with the server.
+
+4. During this analysis, an API endpoint is identified that returns user-related data.
+
+5. The endpoint is evaluated for proper access control and data handling practices.
+
+6. It is observed that the response from the endpoint includes sensitive information that should not be exposed to the client.
+
+7. Among the exposed data, a password hash associated with the authenticated user is found.
+
+8. This indicates a failure in protecting sensitive data at the API level.
+
+9. The issue is categorized under Sensitive Data Exposure, as confidential information is unnecessarily disclosed.
+
+10. The findings are documented and demonstrated within a controlled lab environment.
 
 ## ⚠️ Disclaimer
 This project is for **educational purposes only**.  
@@ -35,3 +51,4 @@ All testing was performed in a controlled lab environment.
 
 ## 📚 Reference
 https://owasp.org/www-project-juice-shop/
+
